@@ -1,42 +1,49 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0B0F19,50:1A2333,100:2563EB&text=Vansh%20Raj%20Singh&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
+
 <h1>Vansh Raj Singh</h1>
 
 <p>
-Full Stack Developer • AI Engineer • UI/UX Designer
+Full Stack Software Engineer • AI Developer • Product Builder • UI/UX Designer • Founder
 </p>
 
 <p>
-Building intelligent products, modern web applications, and scalable digital experiences.
+Founder & CEO of <b>Hack The Future</b> • IT Head at <b>Samadhan Abhiyan</b><br>
+Building AI-powered products, scalable web applications, and technology for education and social impact.
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1200&color=4FC3F7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Artificial+Intelligence;Modern+Web+Applications;Open+Source+Contributor;Building+Hack+The+Future" />
+<p>
+
+<a href="https://vanshrajput.in">Portfolio</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://linkedin.com/in/linkvansh">LinkedIn</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="mailto:vanshraj9966@gmail.com">Email</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://instagram.com/ig_vanshsingh">Instagram</a>
+
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=1200&color=4FC3F7&center=true&vCenter=true&width=900&lines=Building+Products+That+Matter;Artificial+Intelligence;Full+Stack+Engineering;Computer+Vision;Modern+UI%2FUX;Open+Source;Hack+The+Future"/>
 
 </div>
 
 <br>
 
-## About
+## Profile
 
-I build performant web applications, AI-powered products, and modern user experiences with a strong focus on clean architecture, scalability, and thoughtful design.
+I am a software engineer and technology entrepreneur passionate about transforming ideas into impactful digital products.
 
-My interests include
+My work combines software engineering, artificial intelligence, product design, and scalable architecture to build solutions that solve real-world problems. I enjoy creating experiences that are fast, intuitive, and engineered for long-term growth.
 
-• Full Stack Development
+Currently, I am leading the development of **Hack The Future**, a gamified AI-powered learning ecosystem that helps students develop industry-ready skills through practical challenges and real-world experience.
 
-• Artificial Intelligence
+Alongside product development, I manage the technology infrastructure for **Samadhan Abhiyan**, where I design and maintain digital platforms that support awareness initiatives and large-scale community engagement.
 
-• Computer Vision
-
-• Cloud Computing
-
-• UI Engineering
-
-• Product Design
+My technical interests span modern web technologies, machine learning, computer vision, automation, cloud computing, and developer tools.
 
 <br>
-
-## Selected Projects
 
 <table>
 
@@ -44,37 +51,43 @@ My interests include
 
 <td width="50%">
 
-### Hack The Future
+### Experience
 
-AI-powered coding platform focused on learning, challenges, automation, and developer growth.
+Founder & CEO
 
-</td>
+Hack The Future
 
-<td width="50%">
+Building an AI-powered learning ecosystem
 
-### FlowSense AI
+<br>
 
-Intelligent crowd management platform using computer vision and real-time analytics.
+IT Head
 
-</td>
+Samadhan Abhiyan
 
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### Samadhan Abhiyan
-
-Digital infrastructure and web platform for a non-profit organization.
+Leading technology infrastructure and digital platforms
 
 </td>
 
 <td width="50%">
 
-### Personal Portfolio
+### Expertise
 
-Interactive portfolio built with modern frontend technologies.
+Full Stack Engineering
+
+Artificial Intelligence
+
+Computer Vision
+
+Product Architecture
+
+Cloud Computing
+
+UI Engineering
+
+Developer Tools
+
+Automation Systems
 
 </td>
 
@@ -84,100 +97,58 @@ Interactive portfolio built with modern frontend technologies.
 
 <br>
 
-## Technology
+## Technologies
 
-<p>
+<p align="center">
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,java,python,php,kotlin"/>
-
-</p>
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,vite"/>
-
-</p>
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,aws"/>
-
-</p>
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/>
-
-</p>
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=figma,ai,ae,git,github"/>
+<img src="https://skillicons.dev/icons?i=typescript,javascript,java,python,php,kotlin,react,nextjs,nodejs,tailwind,firebase,supabase,mongodb,postgres,aws,tensorflow,pytorch,opencv,git,github,figma,vscode"/>
 
 </p>
 
 <br>
 
-## GitHub Statistics
+## Selected Work
 
-<p align="center">
+<table>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<tr>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=github_dark&hide_border=true"/>
+<td>
 
-</p>
+### Hack The Future
 
-<p align="center">
+AI-powered coding platform with gamification, internships, challenges, and intelligent learning.
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=vanshrajputcodes&theme=github-dark-blue&hide_border=true"/>
+</td>
 
-</p>
+<td>
 
-<p align="center">
+### FlowSense AI
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&theme=github-dark&hide_border=true"/>
+Real-time crowd intelligence platform powered by computer vision and predictive analytics.
 
-</p>
+</td>
 
-<br>
+</tr>
 
-## Current Focus
+<tr>
 
-Building AI-powered developer tools
+<td>
 
-Scaling Hack The Future
+### AI Applications
 
-Exploring Machine Learning and Computer Vision
+Chatbots, automation tools, intelligent assistants, and developer productivity systems.
 
-Contributing to Open Source
+</td>
 
-Creating modern web experiences
+<td>
 
-<br>
+### Modern Web Platforms
 
-## Connect
+High-performance React, Next.js, and TypeScript applications with scalable architecture.
 
-<p>
+</td>
 
-<a href="https://linkedin.com/in/linkvansh">LinkedIn</a>
+</tr>
 
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://instagram.com/ig_vanshsingh">Instagram</a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="mailto:vanshraj9966@gmail.com">Email</a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://vanshrajput.in">Portfolio</a>
-
-</p>
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
+</table>
