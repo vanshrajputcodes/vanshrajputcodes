@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/ascii-profile.png" width="100%" alt="Vansh Raj Singh"/>
+<img src="https://vanshrajput.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-12-2026-12_36_29-PM.png" width="100%" alt="Vansh Raj Singh"/>
 
 # Vansh Raj Singh
 
