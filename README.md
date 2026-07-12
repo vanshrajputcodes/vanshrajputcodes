@@ -4,95 +4,82 @@
 
 # Vansh Raj Singh
 
-### Software Engineer • AI Engineer • Full Stack Developer • Product Builder • Founder
+### Software Engineer • AI Engineer • Full Stack Developer • Founder
 
-Building intelligent software, AI-powered products and scalable digital experiences with a focus on performance, clean architecture and exceptional user experience.
+Building intelligent software, AI-powered products and scalable digital experiences that solve real-world problems.
 
-<p align="center">
+<p>
+
 <a href="https://vanshrajput.in">Portfolio</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/linkvansh">LinkedIn</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:vanshraj9966@gmail.com">Email</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://instagram.com/ig_vanshsingh">Instagram</a>
-</p>
+  •   <a href="https://linkedin.com/in/linkvansh">LinkedIn</a>
+  •   <a href="mailto:vanshraj9966@gmail.com">Email</a>
+  •   <a href="https://instagram.com/ig_vanshsingh">Instagram</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1200&center=true&vCenter=true&width=900&color=58A6FF&lines=Software+Engineer;Artificial+Intelligence;Full+Stack+Development;Computer+Vision;Building+Hack+The+Future;Open+Source+Contributor"/>
+</p>
 
 </div>
 
 <br>
 
-## Professional Profile
+# Engineering Beyond Code
 
-I am a software engineer passionate about building technology that creates meaningful impact. My expertise spans full stack software engineering, artificial intelligence, UI engineering and scalable product development.
+I am a software engineer focused on building products that combine engineering excellence, artificial intelligence and exceptional user experience.
 
-I enjoy transforming complex ideas into elegant digital experiences by combining thoughtful design, clean architecture and modern technologies. My work focuses on building high-performance applications that are intuitive, maintainable and engineered for long-term scalability.
+My work spans full stack development, AI applications, product architecture, computer vision and cloud technologies. I enjoy transforming ambitious ideas into production-ready platforms that are scalable, reliable and designed for long-term impact.
 
-As the Founder of **Hack The Future**, I am developing an AI-powered learning ecosystem designed to bridge the gap between education and industry through intelligent learning, practical challenges and real-world development.
+I founded **Hack The Future**, an AI-powered learning ecosystem built to help students become industry-ready through practical learning, intelligent assistance and real-world projects.
 
-Alongside product development, I lead the technology infrastructure for **Samadhan Abhiyan**, where I design and manage digital platforms supporting education, awareness initiatives and large-scale community engagement.
+I also lead the technology infrastructure for **Samadhan Abhiyan**, where I design digital platforms supporting awareness campaigns, education initiatives and large-scale social impact.
 
-I continuously explore modern technologies including Artificial Intelligence, Computer Vision, Cloud Computing, System Design and Developer Tooling while contributing to projects that solve real-world problems.
+Every project I build is driven by performance, clean architecture and thoughtful design.
 
 <br>
 
-## Core Expertise
+# Highlights
 
 <table>
 
 <tr>
 
-<td width="33%">
+<td width="25%" align="center">
 
-### Software Engineering
+<h2>Founder</h2>
 
-Full Stack Development
-
-Scalable System Architecture
-
-REST API Development
-
-Authentication Systems
-
-Performance Optimization
-
-Database Design
+Hack The Future
 
 </td>
 
-<td width="33%">
+<td width="25%" align="center">
 
-### Artificial Intelligence
+<h2>AI</h2>
 
 Machine Learning
 
 Computer Vision
 
-AI Automation
-
-TensorFlow
-
-PyTorch
-
-OpenCV
+Automation
 
 </td>
 
-<td width="33%">
+<td width="25%" align="center">
 
-### Product Development
+<h2>Full Stack</h2>
 
-UI Engineering
+Modern Web Applications
 
-UX Design
+Cloud Platforms
 
-Product Architecture
+API Development
 
-Cloud Deployment
+</td>
 
-Technical Leadership
+<td width="25%" align="center">
+
+<h2>Focus</h2>
+
+Building Products
+
+Open Source
 
 Developer Experience
 
@@ -104,7 +91,7 @@ Developer Experience
 
 <br>
 
-## Featured Projects
+# Featured Projects
 
 <table>
 
@@ -112,17 +99,17 @@ Developer Experience
 
 <td width="50%">
 
-### Hack The Future
+## Hack The Future
 
-An AI-powered coding and learning platform combining gamification, practical learning, developer tools and career-focused experiences.
+AI-powered learning platform designed for developers through coding challenges, automation, gamification and practical experience.
 
 </td>
 
 <td width="50%">
 
-### FlowSense AI
+## FlowSense AI
 
-An intelligent crowd management platform powered by computer vision, real-time monitoring and predictive analytics.
+Computer vision platform for intelligent crowd monitoring, predictive analytics and real-time decision support.
 
 </td>
 
@@ -132,17 +119,17 @@ An intelligent crowd management platform powered by computer vision, real-time m
 
 <td width="50%">
 
-### Samadhan Abhiyan
+## Samadhan Abhiyan
 
-Digital infrastructure supporting awareness campaigns, educational initiatives and community outreach.
+Technology infrastructure and scalable digital solutions supporting awareness and education initiatives.
 
 </td>
 
 <td width="50%">
 
-### Modern Web Applications
+## Modern Web Products
 
-Production-ready web platforms, dashboards, AI solutions and automation systems built using modern technologies.
+Production-ready SaaS platforms, AI tools, dashboards and enterprise web applications.
 
 </td>
 
@@ -152,39 +139,23 @@ Production-ready web platforms, dashboards, AI solutions and automation systems 
 
 <br>
 
-## Technology Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=typescript,javascript,java,python,php,kotlin" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,vite,threejs" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,aws" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,docker" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,vscode" />
-
-</div>
-
-<br>
-
-## GitHub Analytics
+# Technology
 
 <p align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"/>
+<img src="https://skillicons.dev/icons?i=typescript,javascript,java,python,php,kotlin,react,nextjs,nodejs,tailwind,vite,firebase,supabase,mongodb,postgres,aws,tensorflow,pytorch,opencv,docker,git,github,figma"/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+<br>
+
+# GitHub Analytics
+
+<p align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
@@ -202,7 +173,7 @@ Production-ready web platforms, dashboards, AI solutions and automation systems 
 
 <br>
 
-## Current Focus
+# Current Work
 
 <table>
 
@@ -216,31 +187,25 @@ Machine Learning
 
 Computer Vision
 
-Open Source
-
 </td>
 
 <td>
+
+Full Stack Engineering
 
 Cloud Computing
 
 System Design
 
-Developer Tools
-
-Scalable SaaS Products
-
 </td>
 
 <td>
 
-Performance Engineering
-
-Modern UI Development
+Developer Tools
 
 Automation
 
-Technical Leadership
+Open Source
 
 </td>
 
@@ -250,18 +215,18 @@ Technical Leadership
 
 <br>
 
-## Open Source Philosophy
+# Philosophy
 
-I believe great software is built through continuous learning, collaboration and thoughtful engineering. Every project is an opportunity to create technology that is reliable, scalable and meaningful for the people who use it.
+I believe exceptional software is created through curiosity, disciplined engineering and relentless attention to detail. Every line of code should contribute to products that are reliable, scalable and genuinely valuable for the people who use them.
 
 <br>
 
-## Connect
+# Connect
 
 <p align="center">
 
 <a href="https://vanshrajput.in">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/linkvansh">
@@ -275,11 +240,5 @@ I believe great software is built through continuous learning, collaboration and
 <a href="https://instagram.com/ig_vanshsingh">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-
-</p>
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
