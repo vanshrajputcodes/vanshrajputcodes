@@ -1,99 +1,108 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F2027,50:203A43,100:2C5364&text=Vansh%20Raj%20Singh&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+Engineer;UI%2FUX+Designer;Open+Source+Contributor;Building+Hack+The+Future;Always+Learning+Something+New"/>
+<h1>Vansh Raj Singh</h1>
 
 <p>
-
-<a href="https://komarev.com/ghpvc/?username=vanshrajputcodes">
-<img src="https://komarev.com/ghpvc/?username=vanshrajputcodes&style=for-the-badge&color=0e75b6"/>
-</a>
-
-<a href="https://github.com/vanshrajputcodes?tab=followers">
-<img src="https://img.shields.io/github/followers/vanshrajputcodes?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/vanshrajputcodes">
-<img src="https://img.shields.io/github/stars/vanshrajputcodes?style=for-the-badge"/>
-</a>
-
+Full Stack Developer • AI Engineer • UI/UX Designer
 </p>
+
+<p>
+Building intelligent products, modern web applications, and scalable digital experiences.
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1200&color=4FC3F7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Artificial+Intelligence;Modern+Web+Applications;Open+Source+Contributor;Building+Hack+The+Future" />
 
 </div>
 
----
+<br>
 
-# 💫 About Me
+## About
 
-```yaml
-Name: Vansh Raj Singh
+I build performant web applications, AI-powered products, and modern user experiences with a strong focus on clean architecture, scalability, and thoughtful design.
 
-Location: India 🇮🇳
+My interests include
 
-Role: Full Stack Developer
+• Full Stack Development
 
-Interests:
-  - Artificial Intelligence
-  - SaaS Development
-  - Automation
-  - UI/UX Design
-  - Open Source
-  - Content Creation
+• Artificial Intelligence
 
-Currently Building:
-  - Hack The Future
-  - AI Powered Applications
-  - Modern Web Experiences
+• Computer Vision
 
-Learning:
-  - Machine Learning
-  - Computer Vision
-  - Cloud Computing
-  - System Design
-```
+• Cloud Computing
 
----
+• UI Engineering
 
-# 🚀 Featured Projects
+• Product Design
 
-| Project | Description |
-|---------|-------------|
-| 🚀 Hack The Future | AI Powered Coding Platform |
-| 🤖 FlowSense AI | Smart Crowd Management System |
-| 🌍 Samadhan Abhiyan | NGO Digital Infrastructure |
-| 💼 Portfolio | Interactive Personal Portfolio |
-| ⚡ AI Experiments | Automation & AI Tools |
+<br>
 
----
+## Selected Projects
 
-# 🛠 Tech Stack
+<table>
 
-### Languages
+<tr>
+
+<td width="50%">
+
+### Hack The Future
+
+AI-powered coding platform focused on learning, challenges, automation, and developer growth.
+
+</td>
+
+<td width="50%">
+
+### FlowSense AI
+
+Intelligent crowd management platform using computer vision and real-time analytics.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### Samadhan Abhiyan
+
+Digital infrastructure and web platform for a non-profit organization.
+
+</td>
+
+<td width="50%">
+
+### Personal Portfolio
+
+Interactive portfolio built with modern frontend technologies.
+
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+## Technology
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,python,php,kotlin"/>
+<img src="https://skillicons.dev/icons?i=typescript,javascript,java,python,php,kotlin"/>
 
 </p>
-
-### Frontend
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs,figma"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,vite"/>
 
 </p>
-
-### Backend
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,mongodb,postgres"/>
+<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,aws"/>
 
 </p>
-
-### AI & Data Science
 
 <p>
 
@@ -101,128 +110,74 @@ Learning:
 
 </p>
 
-### Cloud & DevOps
+<p>
+
+<img src="https://skillicons.dev/icons?i=figma,ai,ae,git,github"/>
+
+</p>
+
+<br>
+
+## GitHub Statistics
+
+<p align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=vanshrajputcodes&theme=github-dark-blue&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&theme=github-dark&hide_border=true"/>
+
+</p>
+
+<br>
+
+## Current Focus
+
+Building AI-powered developer tools
+
+Scaling Hack The Future
+
+Exploring Machine Learning and Computer Vision
+
+Contributing to Open Source
+
+Creating modern web experiences
+
+<br>
+
+## Connect
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,github,git,linux"/>
+<a href="https://linkedin.com/in/linkvansh">LinkedIn</a>
+
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://instagram.com/ig_vanshsingh">Instagram</a>
+
+&nbsp;&nbsp;&nbsp;
+
+<a href="mailto:vanshraj9966@gmail.com">Email</a>
+
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://vanshrajput.in">Portfolio</a>
 
 </p>
-
-### Design
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae"/>
-
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=vanshrajputcodes&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vanshrajputcodes&theme=algolia&column=4&margin-w=15&margin-h=15"/>
-
-</p>
-
----
-
-# ⚡ Current Focus
-
-- 🚀 Building Hack The Future
-- 🤖 AI Powered Products
-- 🌍 Open Source Contributions
-- 📱 Modern Full Stack Applications
-- ☁ Cloud Native Development
-
----
-
-# 📚 Currently Learning
-
-- Artificial Intelligence
-- Computer Vision
-- Machine Learning
-- Distributed Systems
-- Cloud Architecture
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://instagram.com/ig_vanshsingh">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/linkvansh">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:vanshraj9966@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://vanshrajput.in">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-</p>
-
----
-
-# 🎯 Quote
-
-<div align="center">
-
-### "Great software isn't built by writing more code. It's built by solving real problems."
-
-</div>
-
----
-
-# 🐍 Contribution Snake
 
 <p align="center">
 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:2C5364,50:203A43,100:0F2027"/>
-
-</div>
