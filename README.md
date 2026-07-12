@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Vansh Raj Singh"/>
+<img src="[./assets/hero.svg](https://vanshrajput.in/wp-content/uploads/2026/07/Untitled-design-4-e1783533750930.png)" width="100%" alt="Vansh Raj Singh"/>
 
 # Vansh Raj Singh
 
