@@ -1,438 +1,844 @@
-# ⚡ Vansh Rajput
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=32&duration=3500&pause=900&color=C8FF5A&center=true&vCenter=true&width=850&lines=Vansh+Rajput+%E2%9A%A1;GenAI+Developer+%C2%B7+AI+Product+Builder;Founder+%40+Hack+The+Future;Building+AI+Products+That+Create+Impact." alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:08090C,50:151B22,100:C8FF5A&text=VANSH%20RAJPUT&fontSize=58&fontColor=F5F5F0&fontAlignY=38&desc=GENAI%20DEVELOPER%20%2F%20AI%20PRODUCT%20BUILDER%20%2F%20FOUNDER&descAlignY=58&descSize=15&animation=fadeIn"/>
 
 <br/>
 
-**GenAI Developer • AI Product Builder • Tech Entrepreneur • Digital Educator**
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=14&duration=3200&pause=1200&color=C8FF5A&center=true&vCenter=true&width=900&lines=BUILDING+INTELLIGENT+SYSTEMS+FOR+REAL-WORLD+IMPACT.;AI+%C3%97+PRODUCTS+%C3%97+EDUCATION+%C3%97+OPPORTUNITY.;FROM+IDEA+TO+SYSTEM.+FROM+SYSTEM+TO+IMPACT."/>
 
-<br/>
+<br/><br/>
 
-<a href="https://www.instagram.com/ig_vanshsingh/">
-  <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/linkvansh/">
-  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.youtube.com/vanshrajputcodes">
-  <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-<a href="https://github.com/vanshrajputcodes">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://vanshrajput.in">PORTFOLIO</a>
+    <a href="https://www.linkedin.com/in/linkvansh/">LINKEDIN</a>
+    <a href="https://github.com/vanshrajputcodes">GITHUB</a>
+    <a href="https://www.instagram.com/ig_vanshsingh/">INSTAGRAM</a>
+    <a href="https://www.youtube.com/vanshrajputcodes">YOUTUBE</a>
+    <a href="https://wa.me/917705993928">WHATSAPP</a>
 
-</div>
+<br/><br/>
 
----
-
-## 👨🏻‍💻 About Me
-
-```javascript
-const vansh = {
-    name: "Vansh Raj Singh",
-    knownAs: "Vansh Rajput",
-
-    roles: [
-        "GenAI Developer",
-        "AI Product Builder",
-        "Tech Entrepreneur",
-        "Digital Educator"
-    ],
-
-    mission: "Build technology that creates real-world impact",
-
-    currentlyBuilding: [
-        "AI Products",
-        "LLM Applications",
-        "Hack The Future Ecosystem",
-        "Computer Vision Systems"
-    ],
-
-    philosophy: "Don't just use technology. Connect it."
-};
-```
-
-I build at the intersection of **Artificial Intelligence, Product Engineering, Education and Entrepreneurship**.
-
-My work focuses on transforming ambitious ideas into real digital products — from the initial problem and system architecture to AI integration, deployment and continuous iteration.
-
-> **AI × Products × Education × Opportunity**
-
----
-
-# 🧠 My Technology Ecosystem
-
-<div align="center">
-
-```text
-                    ┌─────────────────────┐
-                    │     💡 IDEA          │
-                    │  Problem Discovery   │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-              ┌────────────────────────────────┐
-              │       PRODUCT DESIGN           │
-              │ UI • UX • User Flow • System   │
-              └───────────────┬────────────────┘
-                              │
-                              ▼
-        ┌───────────────────────────────────────────┐
-        │              ENGINEERING                  │
-        │ Frontend • Backend • APIs • Databases     │
-        └──────────────────────┬────────────────────┘
-                               │
-                               ▼
-        ┌───────────────────────────────────────────┐
-        │             INTELLIGENCE                  │
-        │ GenAI • LLMs • Computer Vision • ML       │
-        └──────────────────────┬────────────────────┘
-                               │
-                               ▼
-        ┌───────────────────────────────────────────┐
-        │               DEPLOYMENT                  │
-        │ Cloud • Git • GitHub • Production         │
-        └──────────────────────┬────────────────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   🚀 REAL IMPACT     │
-                    └─────────────────────┘
-```
-
-</div>
-
----
-
-# ⚙️ Tech Stack
-
-### 🎨 Frontend
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" />
-
-</div>
-
-### 🧩 Backend & APIs
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=nodejs,python,flask,java" />
-
-</div>
-
-### 🧠 Artificial Intelligence
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" />
-
-</div>
-
-**Core Focus**
-
-```text
-Generative AI
-████████████████████ 100%
-
-LLM Applications
-██████████████████░░  90%
-
-Prompt Engineering
-██████████████████░░  90%
-
-Computer Vision
-████████████████░░░░  80%
-
-Machine Learning
-███████████████░░░░░  75%
-```
-
-### ☁️ Tools & Platforms
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,firebase,postman,vscode" />
-
-</div>
-
----
-
-# 🔄 How I Build Products
-
-<div align="center">
-
-### `01. DISCOVER` → `02. DESIGN` → `03. BUILD` → `04. INTELLIGENCE` → `05. SHIP` → `06. ITERATE`
+<img src="https://img.shields.io/badge/STATUS-BUILDING-C8FF5A?style=flat-square&labelColor=08090C"/>
+<img src="https://img.shields.io/badge/FOCUS-GENERATIVE%20AI-C8FF5A?style=flat-square&labelColor=08090C"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-C8FF5A?style=flat-square&labelColor=08090C"/>
 
 </div>
 
 <br/>
 
-| Stage                    | What happens                                         |
-| ------------------------ | ---------------------------------------------------- |
-| 🔍 **Problem Discovery** | Understand the real problem and user requirements    |
-| 🧩 **System Design**     | Define architecture, workflows and product structure |
-| 🎨 **Experience Layer**  | Build interfaces that make complex systems simple    |
-| 🧠 **AI Integration**    | Add LLMs, automation, ML or computer vision          |
-| 🔗 **Integration**       | Connect APIs, services and application workflows     |
-| 🚀 **Deployment**        | Move the product from prototype to production        |
-| 🔄 **Iteration**         | Learn from usage and continuously improve            |
-
 ---
 
-# 🚀 Featured Projects
-
-## 🤖 AI Resume Builder
-
-> **AI-powered ATS Resume Generation Platform**
-
-An intelligent resume generation platform designed to help users create professional and structured resumes.
+# 01 / THE BUILDER
 
 ```text
-INPUT
-   │
-   ▼
-User Profile
-   │
-   ▼
-AI Content Processing
-   │
-   ▼
-ATS Optimization
-   │
-   ▼
-Professional Resume
+VANSH RAJ SINGH
+PROFESSIONALLY KNOWN AS VANSH RAJPUT
+
+GENAI DEVELOPER
+AI PRODUCT BUILDER
+TECH ENTREPRENEUR
+DIGITAL EDUCATOR
+
+MISSION
+BUILD TECHNOLOGY THAT CREATES PRACTICAL IMPACT.
 ```
 
-**Focus Areas**
+I build at the intersection of **Artificial Intelligence, product engineering, education and entrepreneurship**.
 
-`Generative AI` · `Prompt Engineering` · `Web Application` · `Product Design`
+My work focuses on transforming ideas into connected systems.
 
----
+Not just an interface.
 
-## 🧠 Xenza AI
+Not just a model.
 
-> **An All-in-One AI Ecosystem**
+Not just a repository.
 
-A scalable AI ecosystem integrating multiple intelligent tools and experiences into a unified platform.
+The objective is to understand the problem, design the architecture, build the experience, integrate intelligence and create something people can actually use.
+
+<br/>
 
 ```text
-                  XENZA AI
-                      │
-        ┌─────────────┼─────────────┐
-        │             │             │
-        ▼             ▼             ▼
-     AI TOOLS      AI AGENTS     AI WORKFLOWS
-        │             │             │
-        └─────────────┼─────────────┘
-                      │
-                      ▼
-                 USER EXPERIENCE
+" DON'T JUST USE TECHNOLOGY.
+
+  CONNECT IT. "
 ```
 
-**Status:** 🟡 In Development
+---
+
+# 02 / SYSTEM ARCHITECTURE
+
+<div align="center">
+
+```text
+                         ┌──────────────────────────┐
+                         │          IDEA            │
+                         │    PROBLEM DISCOVERY     │
+                         └────────────┬─────────────┘
+                                      │
+                                      ▼
+                    ┌─────────────────────────────────┐
+                    │          PRODUCT DESIGN         │
+                    │                                 │
+                    │ UI / UX / USER FLOW / SYSTEM    │
+                    └───────────────┬─────────────────┘
+                                    │
+                                    ▼
+              ┌──────────────────────────────────────────┐
+              │               ENGINEERING                │
+              │                                          │
+              │ FRONTEND / BACKEND / APIs / DATA         │
+              └────────────────────┬─────────────────────┘
+                                   │
+                                   ▼
+              ┌──────────────────────────────────────────┐
+              │               INTELLIGENCE               │
+              │                                          │
+              │ GENAI / LLMs / ML / COMPUTER VISION      │
+              └────────────────────┬─────────────────────┘
+                                   │
+                                   ▼
+              ┌──────────────────────────────────────────┐
+              │                DELIVERY                  │
+              │                                          │
+              │ DEPLOYMENT / ITERATION / SCALE           │
+              └────────────────────┬─────────────────────┘
+                                   │
+                                   ▼
+                         ┌──────────────────────────┐
+                         │       REAL IMPACT        │
+                         └──────────────────────────┘
+```
+
+</div>
 
 ---
 
-## 👁️ FlowSense AI
+# 03 / THE STACK
 
-> **AI-Powered Crowd Intelligence & Analytics**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A computer vision platform focused on crowd monitoring, analytics and real-time intelligence.
+### INTERFACE
+
+The experience layer.
+
+Where users interact with the product.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&theme=dark"/>
+
+<br/><br/>
 
 ```text
-CAMERA INPUT
+HTML
+   │
+CSS
+   │
+JAVASCRIPT
+   │
+TYPESCRIPT
+   │
+REACT
+```
+
+</td>
+
+<td width="50%" valign="top">
+
+### APPLICATION
+
+The connection layer.
+
+Where product logic becomes functional.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,python,java,flask&theme=dark"/>
+
+<br/><br/>
+
+```text
+USER REQUEST
+      │
+      ▼
+APPLICATION LOGIC
+      │
+      ▼
+API / SERVICE
+      │
+      ▼
+SYSTEM OUTPUT
+```
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### INTELLIGENCE
+
+The reasoning layer.
+
+Where AI adds capability.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark"/>
+
+<br/><br/>
+
+```text
+GENERATIVE AI
+      │
+LLM APPLICATIONS
+      │
+PROMPT ENGINEERING
+      │
+INTELLIGENT AUTOMATION
+```
+
+</td>
+
+<td width="50%" valign="top">
+
+### VISION
+
+The perception layer.
+
+Where systems process visual information.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=opencv,tensorflow,python&theme=dark"/>
+
+<br/><br/>
+
+```text
+IMAGE INPUT
       │
       ▼
 COMPUTER VISION
       │
       ▼
-AI ANALYSIS
+ANALYSIS
       │
       ▼
-REAL-TIME INSIGHTS
+INSIGHT
 ```
 
-**Technology Focus**
+</td>
+</tr>
 
-`OpenCV` · `TensorFlow` · `Computer Vision` · `Real-Time Analytics`
+<tr>
+<td width="50%" valign="top">
 
----
+### DATA
 
-## 💬 AI Vansh
+The persistence layer.
 
-> **Human-Centered Conversational AI**
+Where systems remember.
 
-An AI assistant focused on multilingual interaction, contextual workflows and more natural digital conversations.
+<br/>
+
+<img src="https://skillicons.dev/icons?i=firebase&theme=dark"/>
+
+<br/><br/>
 
 ```text
-USER
+INPUT
   │
   ▼
-LANGUAGE + CONTEXT
+DATA
   │
   ▼
-LLM INTELLIGENCE
+CONTEXT
   │
   ▼
-AI RESPONSE
-  │
-  ▼
-CONTINUOUS INTERACTION
+PRODUCT STATE
 ```
 
----
+</td>
 
-# 🎓 Hack The Future
+<td width="50%" valign="top">
 
-<div align="center">
+### DELIVERY
 
-## ⚡ BUILD SKILLS. BUILD EXPERIENCE. BUILD YOUR FUTURE.
+The production layer.
 
-</div>
+Where the build becomes accessible.
 
-**Hack The Future** is an evolving AI-driven ecosystem focused on helping students bridge the gap between learning and real-world opportunity.
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
+
+<br/><br/>
 
 ```text
-                    HACK THE FUTURE
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-        ▼                  ▼                  ▼
-     LEARNING           PRACTICE            CAREER
-        │                  │                  │
-        └──────────────────┼──────────────────┘
-                           │
-                           ▼
-                      OPPORTUNITY
+BUILD
+  │
+  ▼
+TEST
+  │
+  ▼
+DEPLOY
+  │
+  ▼
+ITERATE
 ```
 
-### Ecosystem Focus
-
-* 📚 Practical Learning
-* 💻 Real-World Projects
-* 🧠 AI-Powered Learning
-* 🔥 Coding Practice
-* 🚀 Career Readiness
-* 🤝 Internships & Opportunities
-* 👨🏻‍🏫 Mentorship
-* 🌍 Developer Community
+</td>
+</tr>
+</table>
 
 ---
 
-# 📊 GitHub Analytics
+# 04 / PRODUCT PIPELINE
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&hide_border=true&bg_color=000000&title_color=C8FF5A&text_color=FFFFFF&icon_color=C8FF5A" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&hide_border=true&bg_color=000000&title_color=C8FF5A&text_color=FFFFFF" />
-
-</div>
-
----
-
-# 🔥 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&bg_color=000000&color=C8FF5A&line=FFFFFF&point=C8FF5A&area=true&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/vanshrajputcodes/vanshrajputcodes/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-# 🎯 Current Focus
 
 ```text
-[████████████████████] Building AI Products
-[██████████████████░░] Expanding Hack The Future
-[█████████████████░░░] LLM Applications
-[████████████████░░░░] Computer Vision
-[███████████████░░░░░] SaaS Architecture
+  [ 01 ]
+  DISCOVER
+      │
+      │  UNDERSTAND THE PROBLEM
+      ▼
+  ─────────────────────────────────────────
+
+  [ 02 ]
+  DESIGN
+      │
+      │  MAP THE EXPERIENCE + SYSTEM
+      ▼
+  ─────────────────────────────────────────
+
+  [ 03 ]
+  BUILD
+      │
+      │  CREATE THE PRODUCT FOUNDATION
+      ▼
+  ─────────────────────────────────────────
+
+  [ 04 ]
+  INTELLIGENCE
+      │
+      │  ADD AI WHERE IT CREATES VALUE
+      ▼
+  ─────────────────────────────────────────
+
+  [ 05 ]
+  INTEGRATE
+      │
+      │  CONNECT DATA + APIS + SERVICES
+      ▼
+  ─────────────────────────────────────────
+
+  [ 06 ]
+  SHIP
+      │
+      │  MOVE FROM LOCAL TO PRODUCTION
+      ▼
+  ─────────────────────────────────────────
+
+  [ 07 ]
+  ITERATE
+      │
+      │  LEARN FROM REAL USE
+      ▼
+  ─────────────────────────────────────────
+
+  [ LOOP ]
+  BUILD THE NEXT VERSION
 ```
 
-### Currently Exploring
-
-```yaml
-Artificial Intelligence:
-  - Generative AI
-  - LLM Applications
-  - AI Agents
-  - Intelligent Automation
-
-Engineering:
-  - Scalable Architecture
-  - API Systems
-  - Full-Stack Applications
-
-Vision:
-  - Computer Vision
-  - Real-Time Intelligence
-
-Mission:
-  - Build useful technology
-  - Create practical opportunities
-  - Make learning more experiential
-```
+</div>
 
 ---
 
-# 🌐 Connect With Me
+# 05 / FEATURED BUILDS
 
-<div align="center">
+## 01
 
-<a href="https://www.instagram.com/ig_vanshsingh/">
-  <img src="https://img.shields.io/badge/Instagram-Connect%20With%20Me-C8FF5A?style=for-the-badge&logo=instagram&logoColor=black" />
-</a>
+# AI RESUME BUILDER
 
-<a href="https://www.linkedin.com/in/linkvansh/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-C8FF5A?style=for-the-badge&logo=linkedin&logoColor=black" />
-</a>
+```text
+AI PRODUCT
+ATS INTELLIGENCE
+RESUME GENERATION
+```
 
-<a href="https://www.youtube.com/vanshrajputcodes">
-  <img src="https://img.shields.io/badge/YouTube-Watch%20My%20Content-C8FF5A?style=for-the-badge&logo=youtube&logoColor=black" />
-</a>
+An AI-powered product focused on transforming raw user information into structured, professional resume content.
 
-<a href="https://github.com/vanshrajputcodes/">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-C8FF5A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+```text
+┌───────────────────┐
+│    USER INPUT     │
+└─────────┬─────────┘
+          │
+          ▼
+┌───────────────────┐
+│  PROFILE CONTEXT  │
+└─────────┬─────────┘
+          │
+          ▼
+┌───────────────────┐
+│   AI PROCESSING   │
+└─────────┬─────────┘
+          │
+          ▼
+┌───────────────────┐
+│ CONTENT STRUCTURE │
+└─────────┬─────────┘
+          │
+          ▼
+┌───────────────────┐
+│ PROFESSIONAL CV   │
+└───────────────────┘
+```
 
-<a href="https://wa.me/917705993928">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat%20With%20Me-C8FF5A?style=for-the-badge&logo=whatsapp&logoColor=black" />
-</a>
-
-</div>
+`GENERATIVE AI` · `PROMPT ENGINEERING` · `WEB PRODUCT` · `ATS`
 
 <br/>
 
 ---
 
-<div align="center">
+## 02
 
-### ⚡ BUILDING THE FUTURE, ONE SYSTEM AT A TIME.
+# XENZA AI
 
 ```text
-> INITIALIZING NEXT IDEA...
-
-████████████████████████████████████ 100%
-
-STATUS: BUILDING 🚀
+AI ECOSYSTEM
+PRODUCT PLATFORM
+SCALABLE ARCHITECTURE
 ```
 
-<img src="https://komarev.com/ghpvc/?username=vanshrajputcodes&label=PROFILE+VIEWS&color=c8ff5a&style=flat" />
+An evolving all-in-one AI ecosystem designed around the idea that multiple intelligent capabilities can live inside one connected product environment.
+
+<div align="center">
+
+```text
+                         XENZA AI
+                            │
+              ┌─────────────┼─────────────┐
+              │             │             │
+              ▼             ▼             ▼
+
+           AI TOOLS      AI AGENTS      WORKFLOWS
+
+              │             │             │
+              └─────────────┼─────────────┘
+                            │
+                            ▼
+
+                      USER EXPERIENCE
+```
+
+</div>
+
+`GENAI` · `SAAS` · `AI TOOLS` · `PRODUCT SYSTEMS`
+
+**STATUS / IN DEVELOPMENT**
+
+<br/>
+
+---
+
+## 03
+
+# FLOW SENSE AI
+
+```text
+COMPUTER VISION
+CROWD INTELLIGENCE
+REAL-TIME ANALYTICS
+```
+
+An AI-powered system focused on crowd monitoring, computer vision and real-time analytical workflows.
+
+```text
+CAMERA / VIDEO INPUT
+        │
+        ▼
+COMPUTER VISION
+        │
+        ▼
+OBJECT + CROWD ANALYSIS
+        │
+        ▼
+INTELLIGENT PROCESSING
+        │
+        ▼
+REAL-TIME INSIGHTS
+```
+
+`OPENCV` · `TENSORFLOW` · `COMPUTER VISION` · `ANALYTICS`
+
+<br/>
+
+---
+
+## 04
+
+# AI VANSH
+
+```text
+CONVERSATIONAL AI
+MULTILINGUAL INTERACTION
+LLM WORKFLOWS
+```
+
+A human-centered conversational AI concept focused on natural interaction, contextual workflows and intelligent assistance.
+
+```text
+USER
+ │
+ ▼
+LANGUAGE + CONTEXT
+ │
+ ▼
+LLM INTELLIGENCE
+ │
+ ▼
+RESPONSE GENERATION
+ │
+ ▼
+CONTINUOUS INTERACTION
+```
+
+`LLMs` · `GENAI` · `CONVERSATIONAL AI` · `CONTEXT`
+
+<br/>
+
+---
+
+## 05
+
+# AI BIOMETRIC ATTENDANCE
+
+```text
+COMPUTER VISION
+FACE RECOGNITION
+AUTOMATION
+```
+
+An attendance workflow built around AI and computer vision rather than traditional physical biometric systems.
+
+```text
+VISUAL INPUT
+     │
+     ▼
+FACE DETECTION
+     │
+     ▼
+IDENTITY PROCESSING
+     │
+     ▼
+ATTENDANCE LOGIC
+     │
+     ▼
+SYSTEM RECORD
+```
+
+`COMPUTER VISION` · `OPENCV` · `AUTOMATION`
+
+<br/>
+
+---
+
+# 06 / HACK THE FUTURE
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111820,100:C8FF5A&height=130&section=header&text=HACK%20THE%20FUTURE&fontSize=42&fontColor=FFFFFF&animation=fadeIn"/>
+
+</div>
+
+```text
+AI-DRIVEN LEARNING
+        +
+PRACTICAL EXPERIENCE
+        +
+CAREER READINESS
+        =
+OPPORTUNITY
+```
+
+Hack The Future is an evolving ecosystem focused on helping students move beyond passive learning.
+
+The objective is to connect:
+
+```text
+LEARNING
+    │
+    ▼
+PRACTICE
+    │
+    ▼
+REAL-WORLD EXPERIENCE
+    │
+    ▼
+CAREER READINESS
+    │
+    ▼
+OPPORTUNITY
+```
+
+## ECOSYSTEM MODEL
+
+```text
+                        HACK THE FUTURE
+                               │
+        ┌──────────────────────┼──────────────────────┐
+        │                      │                      │
+        ▼                      ▼                      ▼
+
+     LEARNING               PRACTICE                CAREER
+
+        │                      │                      │
+        ▼                      ▼                      ▼
+
+     SKILLS                 PROJECTS              OPPORTUNITY
+
+        └──────────────────────┼──────────────────────┘
+                               │
+                               ▼
+
+                          FUTURE READY
+```
+
+---
+
+# 07 / WHAT I BUILD
+
+<table>
+<tr>
+<td>
+
+### AI PRODUCTS
+
+Intelligent applications designed around real workflows.
+
+</td>
+<td>
+
+### LLM SYSTEMS
+
+Conversational and generative AI experiences.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### COMPUTER VISION
+
+Systems capable of processing and understanding visual information.
+
+</td>
+<td>
+
+### SAAS PLATFORMS
+
+Connected products designed to grow beyond a single feature.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### LEARNING SYSTEMS
+
+Technology experiences focused on practical skill development.
+
+</td>
+<td>
+
+### DEVELOPER TOOLS
+
+Platforms and utilities designed for building and learning.
+
+</td>
+</tr>
+</table>
+
+---
+
+# 08 / CURRENT BUILD STATUS
+
+```text
+SYSTEM / VANSH-RAJPUT
+
+AI PRODUCTS
+
+[████████████████████] ACTIVE
+
+HACK THE FUTURE
+
+[███████████████████░] EXPANDING
+
+LLM APPLICATIONS
+
+[██████████████████░░] BUILDING
+
+COMPUTER VISION
+
+[████████████████░░░░] EXPLORING
+
+SCALABLE SYSTEMS
+
+[███████████████░░░░░] ITERATING
+
+
+STATUS: ONLINE
+MODE: BUILD
+NEXT: SOMETHING BETTER
+```
+
+---
+
+# 09 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&hide_border=true&bg_color=08090C&title_color=C8FF5A&text_color=F5F5F0&icon_color=C8FF5A"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&hide_border=true&bg_color=08090C&title_color=C8FF5A&text_color=F5F5F0"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&bg_color=08090C&color=C8FF5A&line=8FAF48&point=F5F5F0&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+# 10 / CONTRIBUTION SYSTEM
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vanshrajputcodes/vanshrajputcodes/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+
+</div>
+
+```text
+COMMIT
+  │
+  ▼
+BUILD
+  │
+  ▼
+TEST
+  │
+  ▼
+IMPROVE
+  │
+  ▼
+COMMIT AGAIN
+```
+
+---
+
+# 11 / CONNECT
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center">
+
+<a href="https://vanshrajput.in">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+
+<td align="center">
+
+<a href="https://www.linkedin.com/in/linkvansh/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+
+<td align="center">
+
+<a href="https://www.instagram.com/ig_vanshsingh/">
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<a href="https://www.youtube.com/vanshrajputcodes">
+<img src="https://img.shields.io/badge/YOUTUBE-WATCH-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+
+<td align="center">
+
+<a href="https://github.com/vanshrajputcodes">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+
+<td align="center">
+
+<a href="https://wa.me/917705993928">
+<img src="https://img.shields.io/badge/WHATSAPP-MESSAGE-08090C?style=for-the-badge&labelColor=08090C&color=C8FF5A"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+# BUILDING WHAT COMES NEXT.
+
+<br/>
+
+```text
+$ whoami
+
+VANSH RAJPUT
+GENAI DEVELOPER
+AI PRODUCT BUILDER
+FOUNDER
+
+$ status
+
+BUILDING.
+
+$ next
+
+UNKNOWN.
+
+$ objective
+
+CREATE SOMETHING THAT MATTERS.
+```
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=vanshrajputcodes&label=PROFILE%20VIEWS&color=C8FF5A&style=flat-square"/>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:C8FF5A,50:151B22,100:08090C"/>
 
 </div>
