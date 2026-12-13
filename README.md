@@ -1,648 +1,84 @@
+<div align="center"><img src="https://vanshrajput.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-12-2026-12_36_29-PM.png" alt="Vansh Raj Singh" width="100%">
+Vansh Raj Singh
+AI Product Builder · Software Engineer · Founder, Hack The Future
+
+I build software products, web applications and practical AI-powered tools.
+
+<a href="https://vanshrajput.in"><img src="https://img.shields.io/badge/Portfolio-vanshrajput.in-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/linkvansh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:vanshraj9966@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/vanshrajputcodes"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&center=true&vCenter=true&width=650&color=58A6FF&lines=Building+useful+software;Exploring+Generative+AI;Turning+ideas+into+products;Learning+by+shipping" alt="A short animated introduction"></div>About
+I'm a software developer and founder interested in the intersection of AI, product engineering and full-stack development. I enjoy taking an idea from an early sketch to a working product: figuring out the user problem, shaping the experience, building the application and improving it through feedback.
+
+I'm currently building Hack The Future, a learning and developer platform focused on helping students learn, practise, build projects and prepare for opportunities.
+
+My current interests include:
+- Generative AI and LLM-powered applications
+- Full-stack product development
+- Developer tools and learning platforms
+- Computer vision and practical machine learning
+- Cloud infrastructure and automation
+What I work with
+The tools I use vary by project. These are the technologies and areas I work with or explore.
 <div align="center">
+Frontend
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&perline=8" alt="Frontend technologies">
+Backend, data and cloud
+<img src="https://skillicons.dev/icons?i=nodejs,python,flask,firebase,supabase,mongodb,postgres,docker,aws&perline=9" alt="Backend, data and cloud technologies">
+AI and computer vision
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&perline=4" alt="AI and computer vision technologies">
+Tools
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma&perline=5" alt="Development tools"></div>Selected work
+Hack The Future
+Learning platform · Developer tools · Career preparation
 
-<img src="https://vanshrajput.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-12-2026-12_36_29-PM.png" width="100%" alt="Vansh Raj Singh"/>
+I'm building Hack The Future as a place where students can move from learning concepts to practising skills, building projects and preparing for opportunities. The platform brings learning resources and hands-on developer experiences together.
 
-<br/><br/>
+EdTech React TypeScript Supabase Developer Tools
+FlowSense AI
+Computer vision · Crowd analytics
 
-# VANSH RAJ SINGH
+A computer-vision-focused concept for analysing video input and turning detections into useful crowd insights.
 
-### SOFTWARE ENGINEER · AI ENGINEER · FULL STACK DEVELOPER · FOUNDER
+Python Computer Vision AI Analytics
+Samadhan Abhiyan
+Digital platforms · Community initiatives
 
-<p>
-Building AI-powered software, scalable systems and intelligent digital products.
-<br/>
-Focused on clean architecture, automation, product engineering and modern technology.
-</p>
+Worked on digital and technology initiatives supporting education, awareness and community-focused work.
 
-<br/>
+Digital Platforms Education Social Impact
+SaaS and web applications
+Full-stack development · Product engineering
 
-<a href="https://vanshrajput.in">
-<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+I also work on web applications, dashboards and small product ideas, with an emphasis on clear interfaces, useful workflows and maintainable implementation.
+
+Full Stack SaaS APIs Product Development
+How I approach a project
+1. Understand — clarify the problem and who the product is for.
+2. Plan — map the user journey, features and technical approach.
+3. Build — implement the interface, application logic and integrations.
+4. Validate — test the important flows and fix what does not work.
+5. Improve — use feedback and real usage to decide what comes next.
+GitHub activity
+<div align="center"><a href="https://github.com/vanshrajputcodes">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics">
 </a>
-&nbsp;
-<a href="https://linkedin.com/in/linkvansh">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:vanshraj9966@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://instagram.com/ig_vanshsingh">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&center=true&vCenter=true&width=900&color=58A6FF&lines=Software+Engineering;Artificial+Intelligence;Computer+Vision;Full+Stack+Development;Building+Hack+The+Future;Always+Building+Something+New"/>
-
-<br/><br/>
-
-```text
-SYSTEM STATUS: ONLINE
-MODE: BUILD · LEARN · ITERATE
-FOCUS: AI-POWERED SOFTWARE
-```
-
-</div>
-
----
-
-# 01 / ABOUT
-
-I build modern software products that combine **Artificial Intelligence, full stack engineering, cloud technologies and thoughtful user experiences**.
-
-My approach goes beyond writing isolated features. I focus on understanding the problem, designing the system, building the product, connecting intelligent capabilities and improving the result through iteration.
-
-```text
-IDEA
- │
- ▼
-PROBLEM
- │
- ▼
-SYSTEM DESIGN
- │
- ▼
-ENGINEERING
- │
- ▼
-AI / AUTOMATION
- │
- ▼
-DEPLOYMENT
- │
- ▼
-IMPACT
-```
-
-### CURRENT AREAS OF INTEREST
-
-`ARTIFICIAL INTELLIGENCE` · `COMPUTER VISION` · `FULL STACK DEVELOPMENT`
-
-`DEVELOPER TOOLS` · `CLOUD ARCHITECTURE` · `AUTOMATION` · `PRODUCT ENGINEERING`
-
----
-
-# 02 / ENGINEERING SYSTEM
-
-<div align="center">
-
-```text
-                    ┌──────────────────────┐
-                    │      PRODUCT IDEA    │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │    USER EXPERIENCE   │
-                    │   UI · UX · FLOWS    │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-          ┌─────────────────────────────────────┐
-          │          APPLICATION LAYER          │
-          │  FRONTEND · BACKEND · API SYSTEMS   │
-          └──────────────────┬──────────────────┘
-                             │
-                             ▼
-          ┌─────────────────────────────────────┐
-          │          INTELLIGENCE LAYER         │
-          │    AI · LLMs · ML · COMPUTER VISION │
-          └──────────────────┬──────────────────┘
-                             │
-                             ▼
-                    ┌──────────────────────┐
-                    │     DATA + CLOUD     │
-                    │ STORAGE · SERVICES   │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      PRODUCTION      │
-                    │ DEPLOY · SCALE · RUN │
-                    └──────────────────────┘
-```
-
-</div>
-
----
-
-# 03 / TECHNOLOGY STACK
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### FRONTEND SYSTEMS
-
-Modern interfaces and interactive product experiences.
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,vite&theme=dark"/>
-
-</p>
-
-```text
-INTERFACE
-    │
-    ├── HTML
-    ├── CSS
-    ├── JAVASCRIPT
-    ├── TYPESCRIPT
-    └── REACT
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-### BACKEND SYSTEMS
-
-Application logic, APIs and connected services.
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,python,java,flask&theme=dark"/>
-
-</p>
-
-```text
-REQUEST
-   │
-   ▼
-APPLICATION LOGIC
-   │
-   ▼
-API / SERVICE
-   │
-   ▼
-RESPONSE
-```
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ARTIFICIAL INTELLIGENCE
-
-Intelligent applications and automation workflows.
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark"/>
-
-</p>
-
-```text
-GENAI
-  │
-  ├── LLM APPLICATIONS
-  ├── AUTOMATION
-  ├── MACHINE LEARNING
-  └── COMPUTER VISION
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-### DATA + CLOUD
-
-Persistent systems and production infrastructure.
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,docker,aws&theme=dark"/>
-
-</p>
-
-```text
-APPLICATION
-     │
-     ▼
-DATA LAYER
-     │
-     ▼
-CLOUD SERVICES
-     │
-     ▼
-SCALABLE SYSTEM
-```
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ENGINEERING TOOLS
-
-Version control and development workflow.
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma&theme=dark"/>
-
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-### DEVELOPMENT PHILOSOPHY
-
-```text
-KEEP IT CLEAN
-
-BUILD FOR USERS
-
-AUTOMATE REPETITION
-
-DESIGN FOR SCALE
-
-SHIP
-
-MEASURE
-
-ITERATE
-```
-
-</td>
-</tr>
-</table>
-
----
-
-# 04 / HOW I BUILD
-
-<div align="center">
-
-```text
-[ 01 ]  DISCOVER
-          │
-          │  UNDERSTAND THE PROBLEM
-          ▼
-────────────────────────────────────────
-
-[ 02 ]  ARCHITECT
-          │
-          │  DESIGN THE SYSTEM
-          ▼
-────────────────────────────────────────
-
-[ 03 ]  BUILD
-          │
-          │  CREATE THE PRODUCT
-          ▼
-────────────────────────────────────────
-
-[ 04 ]  INTELLIGENCE
-          │
-          │  ADD AI WHERE IT MATTERS
-          ▼
-────────────────────────────────────────
-
-[ 05 ]  CONNECT
-          │
-          │  APIs · DATA · SERVICES
-          ▼
-────────────────────────────────────────
-
-[ 06 ]  DEPLOY
-          │
-          │  MOVE TO PRODUCTION
-          ▼
-────────────────────────────────────────
-
-[ 07 ]  ITERATE
-          │
-          │  IMPROVE FROM REAL USE
-          ▼
-────────────────────────────────────────
-
-        BUILD AGAIN
-```
-
-</div>
-
----
-
-# 05 / FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## 01
-
-### HACK THE FUTURE
-
-**AI-POWERED LEARNING ECOSYSTEM**
-
-A technology-driven ecosystem connecting learning, practical challenges, developer tools, skill development and career readiness.
-
-```text
-LEARN
-  │
-  ▼
-PRACTICE
-  │
-  ▼
-BUILD
-  │
-  ▼
-SHOWCASE
-  │
-  ▼
-OPPORTUNITY
-```
-
-`AI` · `EDTECH` · `GAMIFICATION` · `DEVELOPER TOOLS`
-
-</td>
-
-<td width="50%" valign="top">
-
-## 02
-
-### FLOWSENSE AI
-
-**INTELLIGENT CROWD ANALYTICS**
-
-A Computer Vision-focused platform for crowd monitoring and real-time analytical workflows.
-
-```text
-VIDEO INPUT
-     │
-     ▼
-VISION MODEL
-     │
-     ▼
-DETECTION
-     │
-     ▼
-ANALYSIS
-     │
-     ▼
-INSIGHTS
-```
-
-`COMPUTER VISION` · `AI` · `ANALYTICS`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-## 03
-
-### SAMADHAN ABHIYAN
-
-**DIGITAL INFRASTRUCTURE FOR SOCIAL IMPACT**
-
-Digital platforms and systems supporting education, awareness and social impact initiatives.
-
-```text
-INFORMATION
-     │
-     ▼
-DIGITAL PLATFORM
-     │
-     ▼
-COMMUNITY
-     │
-     ▼
-IMPACT
-```
-
-`DIGITAL SYSTEMS` · `EDUCATION` · `SOCIAL IMPACT`
-
-</td>
-
-<td width="50%" valign="top">
-
-## 04
-
-### MODERN SAAS PRODUCTS
-
-**SCALABLE DIGITAL APPLICATIONS**
-
-Modern dashboards, AI tools, intelligent web applications and product systems designed with scalability in mind.
-
-```text
-USER
- │
- ▼
-PRODUCT
- │
- ├── INTERFACE
- ├── API
- ├── DATA
- └── AI
- │
- ▼
-SYSTEM
-```
-
-`SAAS` · `FULL STACK` · `AI PRODUCTS`
-
-</td>
-</tr>
-</table>
-
----
-
-# 06 / CURRENT FOCUS
-
-<div align="center">
-
-```text
-AI-POWERED PRODUCTS
-
-[████████████████████] ACTIVE
-
-HACK THE FUTURE
-
-[███████████████████░] BUILDING
-
-COMPUTER VISION
-
-[██████████████████░░] EXPLORING
-
-CLOUD NATIVE SYSTEMS
-
-[█████████████████░░░] DEVELOPING
-
-OPEN SOURCE
-
-[████████████████░░░░] CONTRIBUTING
-
-DEVELOPER EXPERIENCE
-
-[███████████████████░] IMPROVING
-```
-
-</div>
-
-Current direction:
-
-```text
-AI
- │
- ├── INTELLIGENT PRODUCTS
- ├── AUTOMATION
- ├── COMPUTER VISION
- └── LLM SYSTEMS
-
-ENGINEERING
- │
- ├── FULL STACK APPLICATIONS
- ├── CLOUD ARCHITECTURE
- ├── DEVELOPER TOOLS
- └── PRODUCT SYSTEMS
-
-MISSION
- │
- └── BUILD TECHNOLOGY WITH PRACTICAL IMPACT
-```
-
----
-
-# 07 / GITHUB ANALYTICS
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=vanshrajputcodes&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=vanshrajputcodes&theme=github-dark&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&theme=github-dark&hide_border=true"/>
-
-</div>
-
----
-
-# 08 / CONTRIBUTION FLOW
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vanshrajputcodes/vanshrajputcodes/output/github-contribution-grid-snake-dark.svg" alt="Contribution Animation"/>
-
-</div>
-
-<div align="center">
-
-```text
-WRITE
-  │
-  ▼
-COMMIT
-  │
-  ▼
-BUILD
-  │
-  ▼
-LEARN
-  │
-  ▼
-IMPROVE
-  │
-  ▼
-REPEAT
-```
-
-</div>
-
----
-
-# 09 / CONNECT
-
-<div align="center">
-
-<a href="https://vanshrajput.in">
-<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/linkvansh">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:vanshraj9966@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/ig_vanshsingh">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
 <a href="https://github.com/vanshrajputcodes">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshrajputcodes&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages">
 </a>
-
-<a href="https://www.youtube.com/vanshrajputcodes">
-<img src="https://img.shields.io/badge/YOUTUBE-WATCH-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-# ENGINEERING SOFTWARE. BUILDING INTELLIGENCE. CREATING IMPACT.
-
-<br/>
-
-```text
-$ whoami
-
-VANSH RAJ SINGH
-
-SOFTWARE ENGINEER
-AI ENGINEER
-FULL STACK DEVELOPER
-FOUNDER
-
-$ current_status
-
-ONLINE
-
-$ system_mode
-
-BUILDING
-
-$ next
-
-SOMETHING BETTER
-```
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=vanshrajputcodes&label=PROFILE%20VIEWS&color=58A6FF&style=flat-square"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0D1117,50:161B22,100:58A6FF"/>
-
-</div>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=vanshrajputcodes&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vanshrajputcodes&theme=github-compact&hide_border=true" alt="GitHub contribution activity"></div>Outside the code
+I like exploring new tools, experimenting with product ideas and sharing what I learn. I believe the best way to understand technology is to use it to solve a real problem.
+Find me online
+- Portfolio: vanshrajput.in
+- LinkedIn: linkedin.com/in/linkvansh
+- Instagram: @ig_vanshsingh
+- YouTube: @vanshrajputcodes
+- Email: vanshraj9966@gmail.com
+<div align="center"><img src="https://raw.githubusercontent.com/vanshrajputcodes/vanshrajputcodes/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
+Thanks for stopping by. Feel free to explore my repositories.
+<img src="https://komarev.com/ghpvc/?username=vanshrajputcodes&label=Profile%20views&color=58A6FF&style=flat" alt="Profile views"></div>
