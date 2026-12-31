@@ -681,7 +681,14 @@ I collect feedback, investigate issues and improve the product through iterative
 
 <!-- PROJECTS:START -->
 
-Recent public projects will appear here after the first successful workflow run.
+| Repository | Language | Stars | Last Push |
+|:---|:---|---:|:---|
+| [test-environment](https://github.com/vanshrajputcodes/test-environment) | TypeScript | 0 | 2026-10-25 |
+| [Hack-The-Future](https://github.com/vanshrajputcodes/Hack-The-Future) | TypeScript | 0 | 2026-07-11 |
+| [Zmart](https://github.com/vanshrajputcodes/Zmart) | TypeScript | 0 | 2026-07-11 |
+| [Flowsense](https://github.com/vanshrajputcodes/Flowsense) | TypeScript | 0 | 2026-05-24 |
+| [Claude-Antigravity](https://github.com/vanshrajputcodes/Claude-Antigravity) | HTML | 0 | 2026-04-21 |
+| [Qr-Based-Attendance-System-](https://github.com/vanshrajputcodes/Qr-Based-Attendance-System-) | TypeScript | 0 | 2026-04-15 |
 
 <!-- PROJECTS:END -->
 
